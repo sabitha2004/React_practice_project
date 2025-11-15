@@ -1,0 +1,52 @@
+[
+  {
+    "id": 1,
+    "title": "Mivi Play 12HRS Playback, Bass Boosted, TWS Feature, IPX...",
+    "brand": "Mivi",
+    "color": "Black",
+    "rating": 4.2,
+    "reviews": 144677,
+    "originalPrice": 1999,
+    "discountedPrice": 799,
+    "discountPercent": 60,
+    "image": "/public/mivi-play.jpg"
+  },
+  {
+    "id": 2,
+    "title": "boAt Stone 650 10W Bluetooth Speaker with HD Sound",
+    "brand": "boAt",
+    "color": "Blue",
+    "rating": 4.3,
+    "reviews": 98000,
+    "originalPrice": 3990,
+    "discountedPrice": 1499,
+    "discountPercent": 62,
+    "image": "/public/boat-stone 650 blue.webp"
+  },
+  {
+    "id": 3,
+    "title": "JBL Go 3, Wireless Ultra Portable Bluetooth Speaker",
+    "brand": "JBL",
+    "color": "Red",
+    "rating": 4.4,
+    "reviews": 215000,
+    "originalPrice": 3499,
+    "discountedPrice": 2499,
+    "discountPercent": 29,
+    "image": "/public/jbl-go-3.jpg"
+  },
+
+  {
+  "id": 4,
+  "title": "Samsung Galaxy A17 5G, 6.6-inch Display, Octa-Core Processor, 128GB Storage, 4GB RAM",
+  "brand": "Samsung",
+  "color": "Black",
+  "rating": 4.5,
+  "reviews": 50000,
+  "originalPrice": 15999,
+  "discountedPrice": 12499,
+  "discountPercent": 22,
+  "image": "/public/samsung-A17.webp"
+}
+
+]

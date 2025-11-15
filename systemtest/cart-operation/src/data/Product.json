@@ -1,0 +1,12 @@
+[
+  { "id": 1, "name": "Mobile","color":"red", "price": 15000, "brand": "Samsung", "rating": 4.5 },
+  { "id": 2, "name": "Laptop","color":"grey", "price": 50000, "brand": "Dell",  "rating": 4.7 },
+  { "id": 3, "name": "Headphone","color":"black", "price": 2000, "brand": "Sony", "rating": 4.3 },
+  { "id": 4, "name": "Smart Watch","color":"peach", "price": 8000, "brand": "Apple", "rating": 4.6 },
+  { "id": 5, "name": "Bluetooth Speaker","color":"blue", "price": 3500, "brand": "JBL", "rating": 4.4 },
+  { "id": 6, "name": "Tablet","color":"grey", "price": 25000, "brand": "Lenovo", "rating": 4.2 },
+  { "id": 7, "name": "Gaming Mouse","color":"white nd red", "price": 1200, "brand": "Logitech", "rating": 4.8 },
+  { "id": 8, "name": "DSLR Camera", "color":"black","price": 45000, "brand": "Canon", "rating": 4.7 },
+  { "id": 9, "name": "External Hard Drive","color":"red", "price": 6000, "brand": "Seagate", "rating": 4.5 },
+  { "id": 10, "name": "Wireless Earbuds", "color":"grey and orange","price": 3000, "brand": "Realme", "rating": 4.3 }
+]

@@ -1,0 +1,52 @@
+body {
+  background:linear-gradient(45deg,lightblue,palegreen);
+  font-family: Arial, sans-serif;
+}
+
+.content{
+    border: 1px solid grey;
+    background-color: white;
+    border-radius: 5px;
+    padding: 15px;
+}
+
+.context{
+    padding: 5px;
+} 
+
+.card {
+  border-radius: 5px;
+  border: 2px solid black;
+  transition: transform 0.2s;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+}
+
+.card img {
+  max-width: 100%;
+  object-fit: contain;
+}
+.btn {
+  cursor: pointer;
+}
+.btn-success {
+  background-color: #198754;
+  border: none;
+}
+.btn-success:hover {
+  background-color: #157347;
+}
+
+.btn-outline-primary {
+  border-color: #0d6efd;
+}
+
+.btn-outline-danger {
+  border-color: #dc3545;
+}
+
+
+
+
